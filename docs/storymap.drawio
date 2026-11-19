@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="EqrlWYQAXW79UGxJ4jYX" name="ページ-1">
-        <mxGraphModel dx="1891" dy="709" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1960" dy="541" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -28,7 +28,7 @@
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;div&gt;結果を確認し、保存するか選択&lt;/div&gt;" vertex="1">
                     <mxGeometry height="60" width="120" x="640" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ボタンを押して入力欄を1つづつ追加する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=8;" value="□ボタンを押して入力欄を1つづつ追加する" vertex="1">
                     <mxGeometry height="60" width="120" x="80" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="追加する入力欄の個数を指定して一括追加する" vertex="1">
