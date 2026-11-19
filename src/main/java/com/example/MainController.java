@@ -36,6 +36,7 @@ public class MainController {
         HBox row = new HBox(8);
 
         TextField nameField = new TextField();
+        nameField.setPromptText("ステータス名称(例：攻撃力)");
     }
 
     private void calcTotal(){
