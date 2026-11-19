@@ -40,6 +40,8 @@ public class MainController {
 
         TextField valueField = new TextField();
         valueField.setPromptText("ステータス数値(例：100)");
+
+        Button deleteButton = new Button();
     }
 
     private void calcTotal(){
