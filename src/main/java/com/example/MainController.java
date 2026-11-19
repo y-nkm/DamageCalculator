@@ -31,6 +31,10 @@ public class MainController {
     }
 
     private void addInputRow(){
+
+    }
+
+    private void calcTotal(){
         
     }
 
