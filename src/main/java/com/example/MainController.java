@@ -23,6 +23,13 @@ public class MainController {
 
     @FXML
     private void initialize() {
+        inputButton.setOnAction(e -> addInputRow());
+        calcButton.setOnAction(e -> calcTotal());
+        saveButton.setOnAction(e -> saveResult());
 
+        addInputRow();
     }
+
+    
+
 }
