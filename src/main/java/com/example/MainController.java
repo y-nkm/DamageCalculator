@@ -31,7 +31,7 @@ public class MainController {
     }
 
     private void addInputRow(){
-
+        
     }
 
     private void calcTotal(){
@@ -39,7 +39,7 @@ public class MainController {
     }
 
     private void saveResult(){
-        
+
     }
 
 }
