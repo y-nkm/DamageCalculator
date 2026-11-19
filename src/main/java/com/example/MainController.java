@@ -30,6 +30,8 @@ public class MainController {
         addInputRow();
     }
 
-    
+    private void addInputRow(){
+        
+    }
 
 }
