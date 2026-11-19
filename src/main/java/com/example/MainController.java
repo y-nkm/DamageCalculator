@@ -39,6 +39,7 @@ public class MainController {
         nameField.setPromptText("ステータス名称(例：攻撃力)");
 
         TextField valueField = new TextField();
+        valueField.setPromptText("ステータス数値(例：100)");
     }
 
     private void calcTotal(){
