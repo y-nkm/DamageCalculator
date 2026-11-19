@@ -35,6 +35,10 @@ public class MainController {
     }
 
     private void calcTotal(){
+
+    }
+
+    private void saveResult(){
         
     }
 
