@@ -42,6 +42,7 @@ public class MainController {
         valueField.setPromptText("ステータス数値(例：100)");
 
         Button deleteButton = new Button();
+        deleteButton.setOnAction(e -> inputContainer.getChildren().remove(row));
     }
 
     private void calcTotal(){
