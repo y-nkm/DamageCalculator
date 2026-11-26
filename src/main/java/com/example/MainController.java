@@ -69,7 +69,9 @@ public class MainController {
     }
 
     private void saveResult(){
-
+        if(inputContainer.getScene() == null){
+            return;
+        }
     }
 
 }
