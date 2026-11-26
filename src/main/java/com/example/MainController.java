@@ -50,7 +50,9 @@ public class MainController {
         double total = 0.0;
 
         for(Node node : inputContainer.getChildren()){
-            
+            if(node instanceof HBox row && row.getChildren().size() >= 2){
+                
+            }
         }
 
         
