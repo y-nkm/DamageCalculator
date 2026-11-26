@@ -91,7 +91,9 @@ public class MainController {
         lines.add("---計算結果---");
 
         for(Node node : inputContainer.getChildren()){
-            
+            if(node instanceof HBox row && row.getChildren().size() >= 2){
+                
+            }
         }
     }
 
