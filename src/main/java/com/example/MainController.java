@@ -56,6 +56,9 @@ public class MainController {
                     if(!text.isEmpty()){
                         try{
                             total += Double.parseDouble(text);
+                        }catch(NumberFormatException e){
+                            resultLabel.setText("数値エラー");
+                            return;
                         }
                     }
                 }
