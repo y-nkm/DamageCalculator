@@ -88,6 +88,7 @@ public class MainController {
     File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
     if(file != null){
         List<String> lines = new ArrayList<>();
+        lines.add("---計算結果---");
     }
 
     
