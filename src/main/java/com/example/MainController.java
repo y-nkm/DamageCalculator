@@ -7,6 +7,7 @@ import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
+import javafx.stage.FileChooser;
 
 public class MainController {
     @FXML
@@ -72,6 +73,8 @@ public class MainController {
         if(inputContainer.getScene() == null){
             return;
         }
+
+        FileChooser fileChooser = new FileChooser();
     }
 
 }
