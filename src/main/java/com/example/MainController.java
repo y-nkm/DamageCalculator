@@ -52,7 +52,7 @@ public class MainController {
         for(Node node : inputContainer.getChildren()){
             if(node instanceof HBox row && row.getChildren().size() >= 2){
                 if(row.getChildren().get(1) instanceof TextField valueField){
-                    
+                    String text = valueField.getText().trim();
                 }
             }
         }
