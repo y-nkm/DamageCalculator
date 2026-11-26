@@ -77,6 +77,8 @@ public class MainController {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("計算結果の保存");
         fileChooser.setInitialFileName("ダメージ計算結果");
+        fileChooser.getExtensionFilters()
+        .add(new FileChooser.ExtensionFilter("テキストファイル(*.txt)", "*.txt"));
     }
 
 }
