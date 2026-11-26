@@ -46,7 +46,13 @@ public class MainController {
     }
 
     private void calcTotal(){
+        double total = 0.0;
 
+        for(Node node : inputContainer.getChildren()){
+            
+        }
+
+        
     }
 
     private void saveResult(){
