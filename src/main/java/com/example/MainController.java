@@ -84,5 +84,10 @@ public class MainController {
     }
 
     File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
+    if(file != null){
+        
+    }
+
+    
 
 }
