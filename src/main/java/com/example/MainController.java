@@ -54,7 +54,9 @@ public class MainController {
                 if(row.getChildren().get(1) instanceof TextField valueField){
                     String text = valueField.getText().trim();
                     if(!text.isEmpty()){
-                        
+                        try{
+                            total += Double.parseDouble(text);
+                        }
                     }
                 }
             }
