@@ -65,7 +65,7 @@ public class MainController {
             }
         }
 
-        
+        resultLabel.setText(String.valueOf(total));
     }
 
     private void saveResult(){
