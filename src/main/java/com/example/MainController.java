@@ -81,4 +81,6 @@ public class MainController {
         .add(new FileChooser.ExtensionFilter("テキストファイル(*.txt)", "*.txt"));
     }
 
+    File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
+
 }
