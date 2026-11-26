@@ -53,6 +53,9 @@ public class MainController {
             if(node instanceof HBox row && row.getChildren().size() >= 2){
                 if(row.getChildren().get(1) instanceof TextField valueField){
                     String text = valueField.getText().trim();
+                    if(!text.isEmpty()){
+                        
+                    }
                 }
             }
         }
