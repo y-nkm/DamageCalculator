@@ -89,6 +89,10 @@ public class MainController {
     if(file != null){
         List<String> lines = new ArrayList<>();
         lines.add("---計算結果---");
+
+        for(Node node : inputContainer.getChildren()){
+            
+        }
     }
 
     
