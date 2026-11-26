@@ -1,6 +1,7 @@
 package com.example;
 
 import java.io.File;
+import java.util.ArrayList;
 
 import javafx.fxml.FXML;
 import javafx.scene.Node;
@@ -85,7 +86,7 @@ public class MainController {
 
     File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
     if(file != null){
-        
+        List<String> lines = new ArrayList<>();
     }
 
     
