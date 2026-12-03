@@ -1,6 +1,7 @@
 package com.example;
 
 import java.io.File;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -105,6 +106,8 @@ public class MainController {
 
             try{
                 Files.write(file.toPath(), lines);
+            }catch(IOException e){
+                resultLabel.setText("保存エラー");
             }
         }
     }
