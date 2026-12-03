@@ -96,6 +96,7 @@ public class MainController {
                 if(node instanceof HBox row && row.getChildren().size() >= 2){
                     String name = (row.getChildren().get(0) instanceof TextField nf) ? nf.getText() : "";
                     String val = (row.getChildren().get(1) instanceof TextField vf) ? vf.getText() : "";
+                    lines.add((name.isEmpty() ? "名称未設定" : name) + ": " + val);
                 }
             }
         }
