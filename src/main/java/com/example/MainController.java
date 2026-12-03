@@ -86,7 +86,6 @@ public class MainController {
         fileChooser.setInitialFileName("ダメージ計算結果");
         fileChooser.getExtensionFilters()
         .add(new FileChooser.ExtensionFilter("テキストファイル(*.txt)", "*.txt"));
-    }
 
     File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
     if(file != null){
