@@ -99,6 +99,8 @@ public class MainController {
                     lines.add((name.isEmpty() ? "名称未設定" : name) + ": " + val);
                 }
             }
+
+            lines.add("------------");
         }
     }
 }
