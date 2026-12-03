@@ -1,14 +1,22 @@
-# App.java
+# `App.java`
 
-# Launcher.java
+# `Launcher.java`
 
-# MainController.java
+# `MainController.java`
 - `addInputRow()`
 	- `HBox`クラスの変数が何を表すか・・・名前入力欄・数値入力欄・削除ボタン同士の横の間隔を何ピクセルにするかを決める
 	- `.setOnAction(e -> ...)`メソッドは、アクションが発生したときに実行するイベントハンドラを登録している
 	- `.setPromptText()`メソッドは、JavaFXの`TextInputControl(TextFieldやTextAreaなど)`や`ComboBox`で使われており、入力欄が空の時に薄く表示される案内テキスト（プレースホルダー）を設定するためのもの
 	- `.getChildren()`メソッドは、1つ左のものが保持している子ノードのリストを取得できる
 	- `.remove()`メソッドは、()の中の変数を削除できる
+	- `row.getChildren().addAll(nameField, valueField, deleteButton);`
+	  では、`row（HBox）`の子要素リストに`nameField, valueField, deleteButton`の３つのUI部品をこの順番でまとめて追加する処理
+		- `row.getChildren()`で、`row`（`HBox`）が保持している子要素リストを取得できる
+		- `.addAll(...)`で、複数の要素を順番にリストへ追加できる
+	- `inputContainer.getChildren().add(row);`
+	  では、1行分のUI部品をまとめた`row（HBox）`を、`inputContainer`の子要素リストの末尾に追加して、画面上に表示させる処理
+		- `inputContainer.getChildren()`で、`inputContainer`が保持している子要素リスト（`ObservableList<Node>`）を取得できる
+		- `.add(...)`で、リストの末尾に1つの要素を追加できる
 - `calcTotal()`
 	- `total`が`int`でなく`double`なのは、計算するときに少数が出る可能性が極めて高いため
 	- `Node`を使うには`import javafx.scene.Node;`でインポートする必要がある
@@ -88,3 +96,30 @@
 	  では、nodeがHBoxであればrowという変数名で扱い、かつそのHBoxの中に子要素が2つ以上入っている時だけ、これ以降の処理に進むという条件チェックを行っている
 		- `node instanceof HBox row`は、`node`が`HBox`か判定し、`row`として使えるようにできる
 		- `row.getChildren().size() >= 2`で、`row`の中に入っている子要素の数が2個以上か調べることができる
+	- `String name = (row.getChildren().get(0) instanceof TextField nf) ? nf.getText() : "";`
+	  では、`row（HBox）`の1番目の子要素が`TextField`であれば、その入力文字列を取得して`name`に代入し、`TextField`でなければ空文字`""`を`name`に代入する処理
+		- `row.getChildren().get(0)`で、`row`の1番目の子要素を取り出せる
+		- `instanceof TextField nf`で、取り出した子要素が`TextField`か判定し、`nf`として扱えるようにしている
+			- `nf`は、`instanceof TextField nf`の中で定義されたローカル変数
+		- `nf.getText()`で、条件が`true`のときに`TextField`の入力文字列を取得できる
+		- `false`の場合は`""`
+		- `(...) ? ... : ...`の形のものは、条件式の結果に応じて2つの値の一方を選ぶ三項演算子
+	- `String val = (row.getChildren().get(1) instanceof TextField vf) ? vf.getText() : "";`
+	  は、1つ上とほぼ同じ
+	- `lines.add((name.isEmpty() ? "名称未設定" : name) + ": " + val);`
+	  では、`name`が空文字`""`であれば`名称未設定`、そうでなければ`name`の値を使い、そのあとに`": "`と`val`を連結して1つの文字列を作り、出力用の行リスト`lines`の末尾に追加する処理
+		- `name.isEmpty()`は、`name`が空文字かどうかを判定できる
+		- `(name.isEmpty() ? "名称未設定" : name)`は、空の時に使う代替文字列と、空でないときに使う元の値を選ぶ三項演算子
+		- `lines.add(...)`は、完成した1行分の文字列を`lines`リストの末尾に追加できる
+	- `lines.add("------------");`
+	  では、文字列のリスト`lines`の末尾に区切り用の文字列`"-----------"`を1要素として追加する処理
+	- `lines.add("結果： " + resultLabel.getText());`では、画面上の`resultLabel`に表示されている現在のテキストを取得し、先頭に`"結果： "`を付けた1行分の文字列を作って、ファイル出力用のリスト`lines`の末尾に追加する処理
+		- `resultLabel.getText()`で、`resultLabel`に表示されている現在の文字列を取得できる
+	- `try{Files.write(file.toPath(), lines);}`
+	  では、`lines`リストに貯めた文字列を`file`が指すパスへ書き込む処理を、ファイル入出力（I/O）例外が起きる可能性のある区間として`try`ブロックで囲んでいる
+		- `file.toPath()`は、`File`オブジェクトを`Path`オブジェクトに変換できる
+		- `Files.write(file.toPath(), lines);`は、文字列のリストをファイルへ書き込むことができる
+	- `catch(IOException e){resultLabel.setText("保存エラー");}`
+	  では、直前の`try`ブロックでファイル書き込みに失敗して`IOException`が発生したときに、画面上の`resultLabel`に`"保存エラー"`と表示してユーザーへ通知する例外処理
+		- `catch (IOException e) { ... }`は、`IOException`が発生したときに実行するブロックを定義できる
+		- `resultLabel.setText("保存エラー");`は、`resultLabel`の表示テキストを`"保存エラー"`に書き換えることができる
