@@ -102,6 +102,10 @@ public class MainController {
 
             lines.add("------------");
             lines.add("結果： " + resultLabel.getText());
+
+            try{
+                Files.write(file.toPath(), lines);
+            }
         }
     }
 }
