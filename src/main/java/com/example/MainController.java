@@ -94,7 +94,7 @@ public class MainController {
 
             for(Node node : inputContainer.getChildren()){
                 if(node instanceof HBox row && row.getChildren().size() >= 2){
-                    
+                    String name = (row.getChildren().get(0) instanceof TextField nf) ? nf.getText() : "";
                 }
             }
         }
