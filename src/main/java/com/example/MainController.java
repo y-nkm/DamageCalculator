@@ -49,6 +49,8 @@ public class MainController {
 
         Button deleteButton = new Button();
         deleteButton.setOnAction(e -> inputContainer.getChildren().remove(row));
+
+        row.getChildren().addAll(nameField, valueField, deleteButton);
     }
 
     private void calcTotal(){
