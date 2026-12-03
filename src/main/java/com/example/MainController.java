@@ -87,18 +87,16 @@ public class MainController {
         fileChooser.getExtensionFilters()
         .add(new FileChooser.ExtensionFilter("テキストファイル(*.txt)", "*.txt"));
 
-    File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
-    if(file != null){
-        List<String> lines = new ArrayList<>();
-        lines.add("---計算結果---");
+        File file = fileChooser.showSaveDialog(inputContainer.getScene().getWindow());
+        if(file != null){
+            List<String> lines = new ArrayList<>();
+            lines.add("---計算結果---");
 
-        for(Node node : inputContainer.getChildren()){
-            if(node instanceof HBox row && row.getChildren().size() >= 2){
-                
+            for(Node node : inputContainer.getChildren()){
+                if(node instanceof HBox row && row.getChildren().size() >= 2){
+                    
+                }
             }
         }
     }
-
-    
-
 }
