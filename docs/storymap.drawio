@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="EqrlWYQAXW79UGxJ4jYX" name="ページ-1">
-        <mxGraphModel dx="1960" dy="541" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1897" dy="598" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -28,16 +28,16 @@
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;div&gt;結果を確認し、保存するか選択&lt;/div&gt;" vertex="1">
                     <mxGeometry height="60" width="120" x="640" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=8;" value="□ボタンを押して入力欄を1つづつ追加する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;arcSize=8;" value="✅ボタンを押して入力欄を1つづつ追加する" vertex="1">
                     <mxGeometry height="60" width="120" x="80" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="追加する入力欄の個数を指定して一括追加する" vertex="1">
                     <mxGeometry height="60" width="120" x="80" y="370" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="選択されたボックスを削除できるようにする" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="🟩選択されたボックスを削除できるようにする" vertex="1">
                     <mxGeometry height="60" width="120" x="220" y="270" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="変数・定数の名前を入力する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅変数・定数の名前を入力する" vertex="1">
                     <mxGeometry height="60" width="120" x="360" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="変数・定数プリセットを予め用意する" vertex="1">
@@ -63,23 +63,23 @@
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-22" edge="1" parent="1" style="endArrow=none;html=1;" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
-                        <mxPoint x="-80" y="550" as="sourcePoint"/>
-                        <mxPoint x="1284.7058823529412" y="550" as="targetPoint"/>
+                        <mxPoint x="-70" y="550" as="sourcePoint"/>
+                        <mxPoint x="1294.7058823529412" y="550" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="予め定数名とその定数の倍率をユーザー側の入力&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;で紐づけする&lt;/span&gt;" vertex="1">
                     <mxGeometry height="60" width="120" x="360" y="470" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="結果を出力する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅結果を出力する" vertex="1">
                     <mxGeometry height="60" width="120" x="640" y="270" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="テキストファイルとして保存する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="🟩テキストファイルとして保存する" vertex="1">
                     <mxGeometry height="60" width="120" x="780" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="計算式をアプリ側で保持する" vertex="1">
                     <mxGeometry height="60" width="120" x="780" y="370" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="変数・定数に数値を入力する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅変数・定数に数値を入力する" vertex="1">
                     <mxGeometry height="60" width="120" x="500" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="プレイヤー" vertex="1">
