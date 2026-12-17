@@ -11,6 +11,7 @@ import javafx.scene.Node;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Tooltip;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.stage.FileChooser;
@@ -50,6 +51,7 @@ public class MainController {
         valueField.setPromptText("ステータス数値(例：100)");
 
         Button deleteButton = new Button("削除（この行を削除）");
+        deleteButton.setTooltip(new Tooltip("この入力行を削除します"));
         deleteButton.setOnAction(e -> inputContainer.getChildren().remove(row));
 
         row.getChildren().addAll(nameField, valueField, deleteButton);
