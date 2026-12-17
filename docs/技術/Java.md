@@ -17,6 +17,10 @@
 	  では、1行分のUI部品をまとめた`row（HBox）`を、`inputContainer`の子要素リストの末尾に追加して、画面上に表示させる処理
 		- `inputContainer.getChildren()`で、`inputContainer`が保持している子要素リスト（`ObservableList<Node>`）を取得できる
 		- `.add(...)`で、リストの末尾に1つの要素を追加できる
+	- `deleteButton.setTooltip(new Tooltip("この入力行を削除します"));`
+	  では、削除ボタン（`deleteButton`）にマウスカーソルを合わせたときに小さく表示される説明文（ツールチップ）として、"この入力行を削除します"を設定する処理を行っている
+		- `.setTooltip(...)`で、ボタンなどのコントロールにツールチップを設定できる
+		- `new Tooltip("この入力行を削除します")`で、表示する説明文を持たせた`Tooltip`オブジェクトを新しく作成している
 - `calcTotal()`
 	- `total`が`int`でなく`double`なのは、計算するときに少数が出る可能性が極めて高いため
 	- `Node`を使うには`import javafx.scene.Node;`でインポートする必要がある
