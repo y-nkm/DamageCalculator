@@ -34,7 +34,7 @@
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="追加する入力欄の個数を指定して一括追加する" vertex="1">
                     <mxGeometry height="60" width="120" x="80" y="370" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="🟩選択されたボックスを削除できるようにする" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="⬜選択されたボックスを削除できるようにする" vertex="1">
                     <mxGeometry height="60" width="120" x="220" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅変数・定数の名前を入力する" vertex="1">
@@ -73,7 +73,7 @@
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅結果を出力する" vertex="1">
                     <mxGeometry height="60" width="120" x="640" y="270" as="geometry"/>
                 </mxCell>
-                <mxCell id="xPfq2zYZi3-tP_dn57BZ-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="🟩テキストファイルとして保存する" vertex="1">
+                <mxCell id="xPfq2zYZi3-tP_dn57BZ-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="⬜テキストファイルとして保存する" vertex="1">
                     <mxGeometry height="60" width="120" x="780" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="xPfq2zYZi3-tP_dn57BZ-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="計算式をアプリ側で保持する" vertex="1">
