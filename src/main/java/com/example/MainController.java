@@ -49,7 +49,7 @@ public class MainController {
         TextField valueField = new TextField();
         valueField.setPromptText("ステータス数値(例：100)");
 
-        Button deleteButton = new Button();
+        Button deleteButton = new Button("削除（この行を削除）");
         deleteButton.setOnAction(e -> inputContainer.getChildren().remove(row));
 
         row.getChildren().addAll(nameField, valueField, deleteButton);
